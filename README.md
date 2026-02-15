@@ -179,6 +179,11 @@ GROKKING AT THE EDGE OF NUMERICAL STABILITY (数値的安定性の限界を突�
 AIによる要約は<a href="https://www.alphaxiv.org/ja/overview/2405.20233v2">こちら</a><br>
 Grokfastは、勾配の低周波成分を選択的に増幅することにより、グロッキングとして知られる遅延汎化現象を、さまざまな深層学習タスクにおいて最大50倍加速させる。
 
+</li><br></li>
+OMNIGROK:GROKKING BEYOND ALGORITHMIC DATA (2023)　機械翻訳は<a href="https://boyoyon.github.io/HTMLs_translated_to_Japanese/papers/2023_OMNIGROK/OMNIGROK.html">こちら</a><br>
+いまさら、だけど、なかなか汎化しないのは、訓練データとテストデータでLoss Landscape が異なるから、というのがしっくりくる。<br>
+Deep Learning 以前から普通に行われているネガティブマイニング(*)をちゃんとやっていないだけなのでは･･･<br>
+(* 苦手なテストデータを克服するため、苦手なテストデータ(ハードネガティブ)と特徴が似ている訓練データを追加して識別面を微調整していた)
 </li><br><li>
 [2]Unified View of Grokking, Double Descent and Emergent Abilities: A Perspective from Circuits Competition　(2023)<br>
 AIによる要約は<a href="https://www.alphaxiv.org/ja/overview/2402.15175v2">こちら</a>
