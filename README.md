@@ -34,7 +34,7 @@
 </p><p>
 <div class="styleBullet">
 <ul><li>
-<a href="https://arxiv.org/html/2611.33825v1">Grokkingと汎化ダイナミクスについて</a><br>
+<a href="https://arxiv.org/html/2611.33825v1">Grokkingと汎化ダイナミクスについて</a> (2026/11/25)<br>
 　AIモード解説によれば<br>
 　　特徴表現（カーネル）が一切変化しない線形モデルであっても、「スペクトルモード間の学習速度の差」と「分類マージンが符号を変えるタイミング（crossing times）の集中」だけで、訓練完了から無限に長い遅延の後に、一瞬で分類精度が0から1へ跳ね上がる現象が起きることを数学的に証明しました。<br>
 　らしい(理解してないけど･･･) AIモード解説は <a href="https://boyoyon.github.io/links2papers/summary_by_ai/20261125_on_grokking_and_dynamics_of_generalization.html">こちら</a><br><br>
