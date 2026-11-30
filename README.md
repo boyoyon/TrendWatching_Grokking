@@ -61,7 +61,7 @@
 　・（確率的）勾配降下法の速度が、勾配の異なる主方向（すなわち、特異方向）に沿って非対称になることで、グロッキングが誘発されることを、経験的かつ理論的に示す。<br>
 　・次に、勾配を正規化し、すべての主方向に沿ったダイナミクスが全く同じ速度で進化するようにする、単純な修正法を提案する。<br>
 　・この修正法 (我々は平等主義勾配降下法（EGD）と呼び、<strong>自然勾配降下法を慎重に修正した形式と見なすことができる</strong>) が、<strong>はるかに高速にグロッキングする</strong>ことを確立する。<br>
- 　AIモードによる解説は <a href="https://boyoyon.github.io/links2papers/summary_by_ai/20260518_egalitarian_gradient_descent.html">こちら</a> (muon と何系していたんだ･･･)
+ 　AIモードによる解説は <a href="https://boyoyon.github.io/links2papers/summary_by_ai/20260518_egalitarian_gradient_descent.html">こちら</a> (muon と関係していたんだ･･･)
 </li><br><li>
      
 <a href="https://arxiv.org/abs/2509.17738">Flatness is Necessary, Neural Collapse is Not: Rethinking Generalization via Grokking</a><br>
